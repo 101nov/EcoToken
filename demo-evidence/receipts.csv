@@ -1,0 +1,4 @@
+receipt_reference,description,expected_verification
+REC-001,Mock recyclable plastic collection,approve
+REC-002,Mock paper collection,approve
+REC-003,Mock unreadable or invalid receipt,reject

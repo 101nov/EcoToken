@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+web/.env
+web/.env.*
+!web/.env.example
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+
+# Frontend
+web/dist/
+
+# Private keys
+*.pem
+*.key
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
