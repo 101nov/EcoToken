@@ -1,6 +1,6 @@
 # 🌱 Eco Token — Verified Recycling Rewards DApp
 
-**CS 173 Blockchain | Group 2 — Chua, Hyeon**
+**CS 173 Blockchain**
 
 Eco Token is a blockchain-based decentralized application (DApp) that rewards participants for **verified recycling activities**. Participants submit simulated recycling receipts, authorized human verifiers approve or reject claims, and an Ethereum smart contract manages **non-transferable ECO points** and **mock reward redemption**.
 
@@ -300,15 +300,7 @@ Redeem mock reward ------------------------> 0 ECO
 
 The **automated test results** and the **successful Sepolia workflow** are separate validation steps. The on-chain demo shows real testnet transactions; the receipts and redeemed reward remain simulated.
 
-## 👥 10. Team Responsibilities
-
-| Team member | Area | Responsibilities |
-| --- | --- | --- |
-| **Jiyu Hyeon** | Blockchain | Solidity contract, tests, Hardhat, local/Sepolia deployment, on-chain demo |
-| **Chua** | Frontend | React UI, participant/verifier views, MetaMask and transaction interaction |
-| **Both** | Integration | End-to-end testing, documentation, final presentation |
-
-## ⚠️ 11. Limitations
+## ⚠️ 10. Limitations
 
 - **Human trust:** Verifiers are authorized, but the blockchain cannot independently confirm that recycling physically occurred.
 - **Synthetic evidence:** Demonstration uses mock receipt references rather than real recycling-facility integration.
@@ -318,7 +310,7 @@ The **automated test results** and the **successful Sepolia workflow** are separ
 - **Non-transferable rewards:** ECO points cannot be traded or transferred between users.
 - **No Eco-Decay:** The proposed inactivity-based decay mechanism was excluded from this MVP.
 
-## 🔮 12. Future Improvements
+## 🔮 11. Future Improvements
 
 - Integrate real recycling collection and proof-of-recycling workflows.
 - Support additional environmental activities and evidence types.
@@ -328,7 +320,7 @@ The **automated test results** and the **successful Sepolia workflow** are separ
 - Index contract events for efficient claim browsing.
 - Revisit the optional **Eco-Decay** feature.
 
-## 📚 13. References
+## 📚 12. References
 
 - [Solidity](https://docs.soliditylang.org/)
 - [Hardhat](https://hardhat.org/docs)
@@ -341,7 +333,6 @@ The **automated test results** and the **successful Sepolia workflow** are separ
 ---
 
 **Project:** Eco Token – Verified Recycling Rewards DApp  
-**Course:** CS 173 – Blockchain  
-**Group:** Group 2 (Chua, Hyeon)  
+**Course:** CS 173 – Blockchain    
 **Academic year:** 2026–2027  
 **Institution:** University of the Philippines Diliman
